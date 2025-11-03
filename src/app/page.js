@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import axios from 'axios';
 import Image from 'next/image';
 
-const API_URL = 'https://pc03-web.onrender.com/api/products';
+const API_URL = process.env.NEXT_PUBLIC_API_URL;
 
 export default function Home() {
   const [products, setProducts] = useState([]);
